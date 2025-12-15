@@ -1,0 +1,52 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#ffffff"/>
+  
+  <!-- Frontend Box -->
+  <rect x="50" y="50" width="300" height="150" fill="#3b82f6" stroke="#000000" stroke-width="2"/>
+  <text x="200" y="90" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">Frontend</text>
+  <text x="200" y="120" font-family="Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle">React + Vite</text>
+  <text x="200" y="140" font-family="Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle">(Port: 5173)</text>
+  
+  <!-- Backend Box -->
+  <rect x="50" y="280" width="300" height="150" fill="#10b981" stroke="#000000" stroke-width="2"/>
+  <text x="200" y="320" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">Backend</text>
+  <text x="200" y="350" font-family="Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle">FastAPI</text>
+  <text x="200" y="370" font-family="Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle">(Port: 8000)</text>
+  
+  <!-- SQLite Database Box -->
+  <rect x="450" y="280" width="200" height="100" fill="#f59e0b" stroke="#000000" stroke-width="2"/>
+  <text x="550" y="315" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="middle">SQLite</text>
+  <text x="550" y="340" font-family="Arial, sans-serif" font-size="14" fill="#000000" text-anchor="middle">Database</text>
+  
+  <!-- The Color API Box -->
+  <rect x="450" y="400" width="200" height="100" fill="#8b5cf6" stroke="#000000" stroke-width="2"/>
+  <text x="550" y="435" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">The Color API</text>
+  <text x="550" y="460" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">(harmonias)</text>
+  
+  <!-- Unsplash API Box -->
+  <rect x="450" y="520" width="200" height="50" fill="#8b5cf6" stroke="#000000" stroke-width="2"/>
+  <text x="550" y="545" font-family="Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle">Unsplash API</text>
+  <text x="550" y="560" font-family="Arial, sans-serif" font-size="10" fill="#ffffff" text-anchor="middle">(opcional)</text>
+  
+  <!-- Arrow: Frontend -> Backend -->
+  <line x1="200" y1="200" x2="200" y2="280" stroke="#666666" stroke-width="2"/>
+  <polygon points="195,275 205,275 200,285" fill="#666666"/>
+  <text x="220" y="240" font-family="Arial, sans-serif" font-size="12" fill="#666666">HTTP/REST</text>
+  
+  <!-- Arrow: Backend -> Database -->
+  <line x1="350" y1="330" x2="450" y2="330" stroke="#666666" stroke-width="2"/>
+  <polygon points="445,325 445,335 455,330" fill="#666666"/>
+  <text x="385" y="320" font-family="Arial, sans-serif" font-size="12" fill="#666666">ORM</text>
+  
+  <!-- Arrow: Backend -> The Color API -->
+  <line x1="350" y1="360" x2="450" y2="450" stroke="#666666" stroke-width="2"/>
+  <polygon points="445,445 445,455 455,450" fill="#666666"/>
+  <text x="385" y="400" font-family="Arial, sans-serif" font-size="12" fill="#666666">GET</text>
+  
+  <!-- Arrow: Backend -> Unsplash API -->
+  <line x1="350" y1="380" x2="450" y2="545" stroke="#666666" stroke-width="2"/>
+  <polygon points="445,540 445,550 455,545" fill="#666666"/>
+  <text x="385" y="460" font-family="Arial, sans-serif" font-size="12" fill="#666666">GET</text>
+</svg>
+

@@ -2,6 +2,12 @@
 
 API REST desenvolvida em FastAPI para geração de paletas de cores estilo Tailwind CSS.
 
+## 🏗️ Arquitetura
+
+![Arquitetura da Aplicação](architecture.svg)
+
+A API se comunica com o frontend via HTTP/REST, persiste dados no SQLite e integra com APIs externas (The Color API e Unsplash API).
+
 ## 🚀 Funcionalidades
 
 - Geração automática de tons 50-900 usando algoritmo HLS
